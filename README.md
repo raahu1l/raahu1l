@@ -1,49 +1,41 @@
 # Hi, I'm Rahul 👋
-Full-Stack Developer building web and AI-powered applications, with a growing focus on cybersecurity and data analytics.
 
-## 🔨 What I Build
-- Web applications and full-stack projects
-- AI-powered applications and tools
-- Projects exploring cybersecurity
+I'm an Information Technology student at Goa College of Engineering, interested in software development and building practical
+applications.
 
-## 🛠 Tech Stack
+I enjoy building web applications, experimenting with AI-powered tools, and exploring ideas through hands-on development.
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css" />
+## What I Work On
 
-**Frontend**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,figma" />
+-   Full-stack web applications
+-   AI-powered applications and tools
+-   Experimenting with new technologies and ideas
 
-**Backend & Databases**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase" />
+## Tech Stack & Tools
 
-**Tools & Deployment**<br>
-<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vercel" />
+**Languages:** Java, Python, JavaScript, C++, SQL
 
-**AI & APIs**<br>
-Groq · OpenRouter · Gemini API
+**Frontend:** React.js, Next.js, HTML
 
-## 📊 Top Languages
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=raahu1l&theme=default" alt="Top languages" />
+**Backend:** Node.js, Express.js
 
-## 🚀 Projects
+**Database & Backend Services:** Supabase
 
-<table>
-  <tr>
-    <td>
-      <b><a href="https://github.com/raahu1l/git-workflow-simulator">📦 Git Workflow Simulator</a></b><br>
-      Open-source sandbox where each user gets their own Dockerized git environment with a real terminal, so they can practice git workflows safely.<br><br>
-      <img src="https://skillicons.dev/icons?i=docker,git" />
-    </td>
-  </tr>
-</table>
+**AI Platforms:** Groq, Gemini
 
-*More in my pinned repositories below ↓*
+**Development Tools:** Git, GitHub, Linux, Postman
 
-## 📈 Currently Learning
-- Cloud
-- Data analytics
-- Cybersecurity
+**Design Tools:** Figma, Canva
 
-## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/rahul-walawalkar-ab9589385) · walawalkarrahul11@gmail.com
+**Hardware & Embedded Systems:** Arduino
+
+## Currently Exploring
+
+-   Cybersecurity and Ethical Hacking
+-   Artificial Intelligence
+-   Cloud Computing
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-walawalkar-ab9589385/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:walawalkarrahul11@gmail.com)
