@@ -33,6 +33,10 @@ More projects in my pinned repos below.
 ## Stack
 <img src="https://skillicons.dev/icons?i=js,ts,python,java,react,nextjs,flutter,nodejs,mysql,mongodb,docker,githubactions,linux&perline=7" />
 
+## Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raahu1l&days=45&theme=tokyo-night&hide_border=true&custom_title=Recent%20Contributions" width="100%" />
+
 ### 📊 Languages Used
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=raahu1l&layout=donut&theme=transparent&hide_border=true)
